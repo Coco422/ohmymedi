@@ -1,0 +1,17 @@
+{
+  "miniprogramRoot": "dist/build/mp-weixin/",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "appid": "touristappid",
+  "projectname": "OhMyMedi",
+  "description": "OhMyMedi 家庭药箱管家小程序",
+  "compileType": "miniprogram",
+  "libVersion": "3.5.0",
+  "condition": {}
+}

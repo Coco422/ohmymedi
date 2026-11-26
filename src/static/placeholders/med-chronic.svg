@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- Placeholder: 慢病常备药盒缩略图 -->
+  <rect width="120" height="120" rx="20" fill="#F8FAFC"/>
+  <rect x="20" y="32" width="80" height="56" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="20" y="32" width="24" height="56" rx="9" fill="#13A669"/>
+  <rect x="36" y="32" width="8" height="56" fill="#13A669"/>
+  <rect x="52" y="46" width="38" height="6" rx="3" fill="#475569"/>
+  <rect x="52" y="58" width="28" height="5" rx="2.5" fill="#CBD5E1"/>
+  <circle cx="32" cy="60" r="7" fill="#FFFFFF" fill-opacity="0.28"/>
+  <path d="M32 56v8M28 60h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

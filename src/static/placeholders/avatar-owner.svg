@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none">
+  <!-- Placeholder: 管理员/本人头像 -->
+  <circle cx="48" cy="48" r="48" fill="#DCFCE7"/>
+  <circle cx="48" cy="39" r="18" fill="#5C3A21"/>
+  <circle cx="48" cy="42" r="14" fill="#FDE1C8"/>
+  <path d="M35 39c3-8 23-8 26 0-5-3-21-3-26 0Z" fill="#5C3A21"/>
+  <circle cx="43" cy="42" r="1.8" fill="#1E293B"/>
+  <circle cx="53" cy="42" r="1.8" fill="#1E293B"/>
+  <path d="M44.5 48c2 2 5 2 7 0" stroke="#D97706" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24 84c4-15 14-22 24-22s20 7 24 22" fill="#13A669"/>
+</svg>

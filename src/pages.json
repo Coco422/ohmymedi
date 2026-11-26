@@ -1,0 +1,105 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "OhMyMedi 家庭药箱管家",
+        "navigationBarBackgroundColor": "#EBF8F1",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/expiry/index",
+      "style": {
+        "navigationBarTitleText": "效期预警",
+        "navigationBarBackgroundColor": "#F2FAF6",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/reminder/index",
+      "style": {
+        "navigationBarTitleText": "今日待服药",
+        "navigationBarBackgroundColor": "#F2FAF6",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/family/index",
+      "style": {
+        "navigationBarTitleText": "家庭与我的",
+        "navigationBarBackgroundColor": "#EBF8F1",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/medicine-form/index",
+      "style": {
+        "navigationBarTitleText": "添加药品",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/medicine-detail/index",
+      "style": {
+        "navigationBarTitleText": "药品详情",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    },
+    {
+      "path": "pages/reminder-form/index",
+      "style": {
+        "navigationBarTitleText": "服药计划",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F4F7F6"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#64748B",
+    "selectedColor": "#13A669",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/box.png",
+        "selectedIconPath": "static/tabbar/box-active.png"
+      },
+      {
+        "pagePath": "pages/expiry/index",
+        "text": "预警",
+        "iconPath": "static/tabbar/expiry.png",
+        "selectedIconPath": "static/tabbar/expiry-active.png"
+      },
+      {
+        "pagePath": "pages/reminder/index",
+        "text": "提醒",
+        "iconPath": "static/tabbar/reminder.png",
+        "selectedIconPath": "static/tabbar/reminder-active.png"
+      },
+      {
+        "pagePath": "pages/family/index",
+        "text": "家庭",
+        "iconPath": "static/tabbar/family.png",
+        "selectedIconPath": "static/tabbar/family-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "OhMyMedi",
+    "navigationBarBackgroundColor": "#EBF8F1",
+    "backgroundColor": "#F4F7F6"
+  }
+}

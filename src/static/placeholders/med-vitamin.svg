@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- Placeholder: 维生素保健药瓶缩略图 -->
+  <rect width="120" height="120" rx="20" fill="#F8FAFC"/>
+  <rect x="42" y="22" width="36" height="14" rx="5" fill="#13A669"/>
+  <rect x="34" y="36" width="52" height="62" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="34" y="50" width="52" height="30" fill="#FEF3C7"/>
+  <circle cx="60" cy="65" r="10" fill="#F59E0B"/>
+  <path d="M56 65h8M60 61v8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
